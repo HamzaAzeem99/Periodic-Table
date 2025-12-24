@@ -1,0 +1,77 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    border-block: border-box;
+}
+#header{
+    text-align: center;
+    color: #732E7D;
+    
+}
+#hydrogen{
+    text-align: center;
+    background-color: greenyellow;
+    color: white;
+}
+.purple{
+    text-align: center;
+    background-color: #9F59FF;
+    color: white;
+}
+.lithium{
+    text-align: center;
+    background-color: #FFF21A;
+    color: white;
+    width: 200px;
+    height: 50px;
+}
+.orange{
+    text-align: center;
+    background-color: orange;
+    color: white;
+}
+.inkblue{
+    text-align: center;
+    background-color: #7580F8;
+    color: white ;
+}
+.black{
+    text-align: center;
+    background-color: black;
+    color: white;
+    padding: 10px;
+    height: 100px;
+    width: 150px;
+}
+.grey{
+    text-align: center;
+    background-color: grey;
+    color: White;
+}
+.pink{
+    text-align: center;
+    background-color: #DE1F55;
+    color: white;
+}
+.lightblue{
+    text-align: center;
+    background-color: lightskyblue;
+    color: white;
+}
+.lightred{
+    text-align: center;
+    background-color: orangered;
+    color: white;
+}
+.lightgreen{
+    text-align: center;
+    background-color: lightgreen;
+    color: white;
+}
+td{
+    margin: 5px 5px;
+    padding: 5px 5px;
+}
+.tr{
+    margin: 40px 40px;
+}
